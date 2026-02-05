@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bai7ghjnrkeh8"]
+
+[ext_resource type="Script" uid="uid://dq54unnedhx2a" path="res://nakama_client.gd" id="1_qk020"]
+
+[node name="NakamaClient" type="Node2D"]
+script = ExtResource("1_qk020")

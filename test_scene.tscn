@@ -1,0 +1,306 @@
+[gd_scene load_steps=2 format=3 uid="uid://b80kw4xaqvmey"]
+
+[ext_resource type="Script" uid="uid://dqxh0xhj4diwd" path="res://nakama_mp.gd" id="1_uhqqe"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uhqqe")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -131.0
+offset_top = -289.0
+offset_right = 189.0
+offset_bottom = -117.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="UserAccount" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 46.0
+offset_right = 135.0
+offset_bottom = 69.0
+text = "user account"
+
+[node name="UserAccountText" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 47.0
+offset_right = 298.0
+offset_bottom = 70.0
+text = "user account text"
+
+[node name="DisplayName" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 95.0
+offset_right = 137.0
+offset_bottom = 118.0
+text = "display name"
+
+[node name="DisplayNameText" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 166.0
+offset_top = 95.0
+offset_right = 304.0
+offset_bottom = 118.0
+text = "display name text"
+
+[node name="Panel2" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 46.0
+offset_top = 16.0
+offset_right = 411.0
+offset_bottom = 275.0
+
+[node name="Label" type="Label" parent="Panel2"]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 72.0
+offset_right = 110.0
+offset_bottom = 121.0
+text = "Email
+"
+
+[node name="Label2" type="Label" parent="Panel2"]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 137.0
+offset_right = 112.0
+offset_bottom = 186.0
+text = "Password
+"
+
+[node name="EmailInput" type="LineEdit" parent="Panel2"]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 73.0
+offset_right = 339.0
+offset_bottom = 104.0
+text = "test@gmail.com"
+
+[node name="PasswordInput" type="LineEdit" parent="Panel2"]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 137.0
+offset_right = 344.0
+offset_bottom = 168.0
+text = "password"
+
+[node name="LoginButton" type="Button" parent="Panel2"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.588
+anchor_top = 0.71800005
+anchor_right = 0.588
+anchor_bottom = 0.71800005
+offset_left = -100.619995
+offset_top = -5.962021
+offset_right = 36.380005
+offset_bottom = 56.03798
+grow_horizontal = 2
+grow_vertical = 2
+text = "SUBMIT
+"
+
+[node name="Panel3" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 354.0
+offset_right = 238.0
+offset_bottom = 583.0
+
+[node name="Button" type="Button" parent="Panel3"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -62.5
+offset_top = -87.5
+offset_right = 31.5
+offset_bottom = -56.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Store Data
+"
+
+[node name="Button2" type="Button" parent="Panel3"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.5
+offset_top = -33.5
+offset_right = 30.5
+offset_bottom = -2.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "List Data
+"
+
+[node name="Button3" type="Button" parent="Panel3"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -59.5
+offset_top = 29.5
+offset_right = 32.5
+offset_bottom = 60.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Read Data
+"
+
+[node name="Panel4" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 348.0
+offset_right = 710.0
+offset_bottom = 584.0
+
+[node name="joincreate" type="Button" parent="Panel4"]
+layout_mode = 0
+offset_left = 253.0
+offset_top = 113.0
+offset_right = 393.0
+offset_bottom = 164.0
+text = "Join/create"
+
+[node name="startMatchMaking" type="Button" parent="Panel4"]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 169.0
+offset_right = 397.0
+offset_bottom = 220.0
+text = "start Match
+"
+
+[node name="LineEdit" type="LineEdit" parent="Panel4"]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 31.0
+offset_right = 401.0
+offset_bottom = 94.0
+
+[node name="Label" type="Label" parent="Panel4"]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 30.0
+offset_right = 130.0
+offset_bottom = 91.0
+text = "Name of 
+Match"
+
+[node name="Ping" type="Button" parent="Panel4"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 109.0
+offset_right = 122.0
+offset_bottom = 155.0
+text = "ping"
+
+[node name="startGame" type="Button" parent="Panel4"]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 174.0
+offset_right = 133.0
+offset_bottom = 215.0
+text = "Start Game
+"
+
+[node name="Panel5" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 804.0
+offset_top = 33.0
+offset_right = 1111.0
+offset_bottom = 255.0
+
+[node name="LineEdit" type="LineEdit" parent="Panel5"]
+layout_mode = 0
+offset_left = 46.0
+offset_top = 46.0
+offset_right = 268.0
+offset_bottom = 81.0
+placeholder_text = "Name of friend"
+
+[node name="addFriend" type="Button" parent="Panel5"]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 118.0
+offset_right = 285.0
+offset_bottom = 164.0
+text = "add friend
+"
+
+[node name="rmFriend" type="Button" parent="Panel5"]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 167.0
+offset_right = 289.0
+offset_bottom = 213.0
+text = "rm friend
+"
+
+[node name="getFriend" type="Button" parent="Panel5"]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 117.0
+offset_right = 138.0
+offset_bottom = 163.0
+text = "get friends
+"
+
+[node name="Panel6" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 803.0
+offset_top = 291.0
+offset_right = 1110.0
+offset_bottom = 616.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel6"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel6"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 46.0
+grow_horizontal = 2
+bbcode_enabled = true
+text = "[center][b]Friend:"
+
+[connection signal="button_down" from="Panel2/LoginButton" to="." method="_on_login_button_button_down"]
+[connection signal="button_down" from="Panel3/Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Panel3/Button2" to="." method="_on_button_2_button_down"]
+[connection signal="button_down" from="Panel3/Button3" to="." method="_on_button_3_button_down"]
+[connection signal="button_down" from="Panel4/joincreate" to="." method="_on_joincreate_button_down"]
+[connection signal="button_down" from="Panel4/startMatchMaking" to="." method="_on_start_match_making_button_down"]
+[connection signal="button_down" from="Panel4/Ping" to="." method="_on_ping_button_down"]
+[connection signal="button_down" from="Panel4/startGame" to="." method="_on_start_game_button_down"]
+[connection signal="button_down" from="Panel5/addFriend" to="." method="_on_add_friend_button_down"]
+[connection signal="button_down" from="Panel5/rmFriend" to="." method="_on_rm_friend_button_down"]
+[connection signal="button_down" from="Panel5/getFriend" to="." method="_on_get_friend_button_down"]
